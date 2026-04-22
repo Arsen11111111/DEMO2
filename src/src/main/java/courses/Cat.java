@@ -1,4 +1,4 @@
-package DEMO2;
+package courses;
 
 public class Cat {
     @Override
